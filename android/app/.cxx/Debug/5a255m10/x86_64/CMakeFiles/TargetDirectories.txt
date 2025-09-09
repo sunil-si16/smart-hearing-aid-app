@@ -1,0 +1,2 @@
+C:/Users/stars/OneDrive/Documents/flutter_learn/hearclear_dsp/android/app/.cxx/Debug/5a255m10/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/stars/OneDrive/Documents/flutter_learn/hearclear_dsp/android/app/.cxx/Debug/5a255m10/x86_64/CMakeFiles/rebuild_cache.dir
